@@ -1,6 +1,6 @@
 # Charter for Working Group — Network Management Operations (NMOP)
 
-Source: https://datatracker.ietf.org/doc/charter-ietf-nmop/ (charter-ietf-nmop-01-04)
+Source: https://datatracker.ietf.org/doc/charter-ietf-nmop/ (charter-ietf-nmop-01-04; proposed 01-05)
 
 ## Charter for Working Group
 
@@ -20,7 +20,7 @@ The Network Management Operations working group is scoped, in rough order from h
 
 - Present and discuss operational issues faced by the deployment of existing network management technologies.
 
-- Discuss ideas for future short-term experiments (i.e., those focused on incremental improvements to network management operations that can be achieved in 1-2 years) and report on the progress of the relevant experimentation being done in the community.
+- Discuss ideas for future short-term experiments (i.e., those focused on incremental improvements to network management operations that can be achieved in 1-2 years) and report on the progress of relevant experimentation being done in the community. This includes experiments applying AI techniques, such as machine learning or LLM-based agents, to the working group's work on anomaly detection, problem and incident management. Experiments are run by participants in the community, for example at IETF hackathons. Before an experiment becomes a working group candidate, a proposal, usually an Internet-Draft, must state its boundaries, exit criteria, and implementation commitment, and needs AD agreement. The chairs, in consultation with the AD, may defer working group adoption of an experiment proposal if the working group lacks the capacity to support it. Results are documented under the operational experience item below.
 
 - Discuss network operator use cases and requirements for solving anticipated problems related to the deployment of network management technologies.
 
@@ -30,7 +30,7 @@ The Network Management Operations working group is scoped, in rough order from h
 
 - Document operational experience and best practice for network management and telemetry deployment as BCPs or Informational RFCs.
 
-The working group may conduct experiments applying AI techniques to its existing work on anomaly detection, problem and incident management. Each experiment requires a proposal stating its boundaries, exit criteria, and implementation commitment, and needs working group consensus and AD agreement before it is adopted. The chairs, in consultation with the AD, may defer an AI experiment that otherwise meets these criteria if the working group lacks the capacity to support it. The working group will not develop AI models, agent architectures or frameworks, or agent protocols. AI experiments in other areas require a charter update.
+The working group will not develop AI models or agent architectures or frameworks. Research questions belong in the NMRG. The working group will coordinate with NMRG, and with DAWN and AUDIT where experiments touch discovery or traceability.
 
 This working group is not chartered to work on new protocols or protocol enhancements.
 
@@ -42,10 +42,9 @@ The current topics of focus for the working group are:
 
 - Anomaly detection, problem and incident management
 
-- Issues related to deployment/usage of YANG topology modules (e.g., to model a Digital Map)
+- Issues related to deployment/usage of YANG topology modules (e.g., SIMAP)
 
-- Consider/plan an approach for updating [RFC 3535](https://datatracker.ietf.org/doc/rfc3535/)-bis (collecting updated operator requirements for IETF network management solutions)
-- Apply AI techniques to its existing work on anomaly detection, problem and incident management
+- Consider/plan an approach for updating [RFC 3535](https://datatracker.ietf.org/doc/rfc3535/) (collecting updated operator requirements for IETF network management solutions)
 
 Like many of the "ops" working groups, this working group is expected to be long-lived, and is expected to remain open whilst there is sufficient interest and drive from the operators to work on topics within the scope described above.
 
